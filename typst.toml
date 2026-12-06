@@ -1,0 +1,17 @@
+[package]
+name = "nbrain-mena"
+version = "1.0.0"
+entrypoint = "lib.typ"
+authors = ["Eng. Nadeem Mohamed Badr Eldin <https://nadeembadr.com>"]
+license = "MIT"
+description = "Bilingual Arabic RTL / English LTR Typst templates for Saudi ZATCA Phase 2, Egypt ETA & UAE Peppol Tax Invoices and MENA IEEE/University Research Papers with automatic LTR numeric/IBAN BiDi isolation."
+homepage = "https://nbrain-studio.github.io/nbrain-typst-mena/"
+repository = "https://github.com/NBrain-Studio/nbrain-typst-mena"
+keywords = ["arabic", "rtl", "bidi", "zatca", "invoice", "mena", "ieee", "academic"]
+categories = ["office", "paper", "languages"]
+compiler = "0.12.0"
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
